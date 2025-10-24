@@ -1,0 +1,14 @@
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\bin\Debug\net9.0\Calculadora de Média.exe
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\bin\Debug\net9.0\Calculadora de Média.deps.json
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\bin\Debug\net9.0\Calculadora de Média.runtimeconfig.json
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\bin\Debug\net9.0\Calculadora de Média.dll
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\bin\Debug\net9.0\Calculadora de Média.pdb
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\obj\Debug\net9.0\Calculadora de Média.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\obj\Debug\net9.0\Calculadora de Média.AssemblyInfoInputs.cache
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\obj\Debug\net9.0\Calculadora de Média.AssemblyInfo.cs
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\obj\Debug\net9.0\Calculadora de Média.csproj.CoreCompileInputs.cache
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\obj\Debug\net9.0\Calculadora de Média.dll
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\obj\Debug\net9.0\refint\Calculadora de Média.dll
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\obj\Debug\net9.0\Calculadora de Média.pdb
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\obj\Debug\net9.0\Calculadora de Média.genruntimeconfig.cache
+C:\Users\gabri\OneDrive\Área de Trabalho\Calculadora de Média\obj\Debug\net9.0\ref\Calculadora de Média.dll

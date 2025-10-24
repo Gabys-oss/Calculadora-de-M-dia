@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Calculadora de Média", "Calculadora de Média.csproj", "{EFEEB0CB-95D4-B123-C42D-0459B8FED4DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EFEEB0CB-95D4-B123-C42D-0459B8FED4DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFEEB0CB-95D4-B123-C42D-0459B8FED4DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFEEB0CB-95D4-B123-C42D-0459B8FED4DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFEEB0CB-95D4-B123-C42D-0459B8FED4DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FA239BB3-704E-4C78-BBDB-A8844D753C40}
+	EndGlobalSection
+EndGlobal
